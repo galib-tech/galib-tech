@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Abdullah
+# 👋 Hi, I'm Abdullah Al Galib
 
 💡 Data & ML Enthusiast  
 📊 Passionate about solving real-world problems  
