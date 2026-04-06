@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I'm Abdullah
 
-<!--
-**galib-tech/galib-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💡 Data & ML Enthusiast  
+📊 Passionate about solving real-world problems  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- Python
+- SQL
+- Machine Learning
+- Data Analysis
+
+---
+
+## 📊 Projects
+- Sales Data Analysis (SQL)
+- Credit Card Fraud Detection (ML)
+
+---
+
+## 📈 GitHub Stats
+(add later)
+
+---
+
+## 📫 Contact
+- Email: your@email.com
+- LinkedIn: your link
